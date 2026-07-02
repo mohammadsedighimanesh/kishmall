@@ -17,7 +17,7 @@ function figmaAssetResolver() {
 }
 
 export default defineConfig({
-  base: process.env.GITHUB_ACTIONS ? '/personal-academic-portfolio/' : '/',
+  base: process.env.GITHUB_ACTIONS ? '/kishmall/' : '/',
   server: {
     host: '0.0.0.0',
     port: 5173,
